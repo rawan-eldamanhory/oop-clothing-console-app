@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32414.318
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OopClothingConsoleAPP", "Oop_Project(software development)\OopClothingConsoleAPP.csproj", "{D28DB56F-BA0A-49ED-B36D-66EB3E2F3806}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D28DB56F-BA0A-49ED-B36D-66EB3E2F3806}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D28DB56F-BA0A-49ED-B36D-66EB3E2F3806}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D28DB56F-BA0A-49ED-B36D-66EB3E2F3806}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D28DB56F-BA0A-49ED-B36D-66EB3E2F3806}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {914FD768-25AC-46AE-A8A0-6DDC104EA6C7}
+	EndGlobalSection
+EndGlobal
