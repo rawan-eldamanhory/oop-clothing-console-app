@@ -7,7 +7,7 @@ A C# console application demonstrating Object-Oriented Programming (OOP) concept
 - Method usage for modifying object state
 - Simple calculations (discounts, price modifications)
 - Object instantiation and interaction
-
+ 
 ## Classes
 - Clothing – base class with color, size, style, price, and methods to modify price and calculate discounts  
 - Shirt – adds long_or_short property and DoublePrice() method  
